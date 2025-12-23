@@ -1,0 +1,9 @@
+Zelesis[[:space:]]AI filter=lfs diff=lfs merge=lfs -text
+Zelesis_AI filter=lfs diff=lfs merge=lfs -text
+opencv_world4100.dll filter=lfs diff=lfs merge=lfs -text
+onnxruntime.dll filter=lfs diff=lfs merge=lfs -text
+nvinfer_builder_resource_10.dll filter=lfs diff=lfs merge=lfs -text
+nvinfer_10.dll filter=lfs diff=lfs merge=lfs -text
+cufft64_11.dll filter=lfs diff=lfs merge=lfs -text
+cublasLt64_12.dll filter=lfs diff=lfs merge=lfs -text
+*.dll filter=lfs diff=lfs merge=lfs -text
