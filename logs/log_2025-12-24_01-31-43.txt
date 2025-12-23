@@ -1,0 +1,90 @@
+[Logger] Logging to: logs/log_2025-12-24_01-31-43.txt
+[Config] Monitor 0 resolution: 1080x1920, aspect ratio: 1.77778
+[Config] Auto-calculated FOV Y: 129Ã‚Â° (from FOV X: 100Ã‚Â°)
+[Config] Auto-calculated Zoom FOV Y: 91Ã‚Â° (from Zoom FOV X: 60Ã‚Â°)
+[UAC PROMPT] Running as Administrator
+[MAIN] Loading custom fonts...
+[Config] Monitor 0 resolution: 1080x1920, aspect ratio: 1.77778
+[Config] Auto-calculated FOV Y: 129Ã‚Â° (from FOV X: 100Ã‚Â°)
+[Config] Auto-calculated Zoom FOV Y: 91Ã‚Â° (from Zoom FOV X: 60Ã‚Â°)
+[MAIN] Performance logging disabled (Public release)
+[LoadingWindow] Critical: Qt resource icon not found - check resources.qrc compilation
+[MAIN] Starting integrity verification...
+[Integrity] Performing startup integrity check...
+[Integrity] Verifying executable hash...
+[Integrity] Executable hash verified successfully.
+[Integrity] Checking for API hooks...
+[Integrity] Startup integrity check PASSED!
+[MAIN] Integrity verification completed successfully.
+[MAIN] Enabling anti-debugging protection (Public release)
+[DRM] Enabling anti-debugging protection (Public release)
+[MAIN] Starting file validation...
+[FileValidation] Checking core dependencies...
+[FileValidation] Found core file: ghub_mouse.dll
+[FileValidation] Checking for required model files...
+[ModelDownloader] Found model: CS2.onnx
+[ModelDownloader] Found model: Fortnite.onnx
+[ModelDownloader] Found model: PUBG.onnx
+[ModelDownloader] Found model: Roblox.onnx
+[ModelDownloader] Found model: Universal.onnx
+[ModelDownloader] All required models are present
+[FileValidation] Found model: CS2.onnx
+[FileValidation] Found model: Fortnite.onnx
+[FileValidation] Found model: PUBG.onnx
+[FileValidation] Found model: Roblox.onnx
+[FileValidation] Found model: Universal.onnx
+[FileValidation] Model validation successful.
+[MAIN] File validation completed successfully.
+[MAIN] Continuing with capture system initialization...
+[MAIN] Loaded version: 2.2.5
+[MAIN] Detecting GPU hardware and validating backend configuration...
+
+=== GPU Detection Results ===
+[GPU Detect] NVIDIA GeForce RTX 4060 (compute 8.9) - TensorRT 10 compatible
+
+GPU 0:
+  Name: NVIDIA GeForce RTX 4060
+  Vendor: NVIDIA
+  Dedicated Memory: 7957 MB
+  Shared Memory: 16347 MB
+  Type: Discrete
+  CUDA Support: Yes
+  DirectML Support: Yes
+[GPU Detect] NVIDIA GPU with TensorRT support detected: NVIDIA GeForce RTX 4060
+  Recommended Backend: TRT
+
+GPU 1:
+  Name: NVIDIA GeForce RTX 4060
+  Vendor: NVIDIA
+  Dedicated Memory: 7957 MB
+  Shared Memory: 16347 MB
+  Type: Discrete
+  CUDA Support: No
+  DirectML Support: Yes
+[GPU Detect] Older NVIDIA GPU detected: NVIDIA GeForce RTX 4060 - Using DirectML for compatibility
+  Recommended Backend: DML
+[GPU Detect] NVIDIA GeForce RTX 4060 (compute 8.9) - TensorRT 10 compatible
+
+Best GPU for AI: NVIDIA GeForce RTX 4060 (NVIDIA)
+Optimal Backend: [GPU Detect] NVIDIA GPU with TensorRT support detected: NVIDIA GeForce RTX 4060
+TRT
+
+=============================
+[GPU Detect] NVIDIA GeForce RTX 4060 (compute 8.9) - TensorRT 10 compatible
+[GPU Detect] NVIDIA GPU with TensorRT support detected: NVIDIA GeForce RTX 4060
+[MAIN] Backend configuration validated: TRT
+[MAIN] CUDA validation passed: 1 device(s) detected
+UDP Command Listener started on port 26513
+[MAIN] Detecting and configuring optimal GPU backend...
+[MAIN] Using backend: TRT
+[MAIN] Qt Application initialized
+[MAIN] Checking internet connectivity...
+[DRM] Checking internet connectivity...
+[DRM] Testing connection to: https://www.google.com
+[DRM] Internet connectivity confirmed via: https://www.google.com
+[MAIN] Internet connectivity confirmed
+[MAIN] No saved key found. Will show welcome window.
+[MAIN] Showing welcome window for activation
+[MAIN] Product key activation failed.
+[MAIN] DRM Error: Server response for binding did not indicate success. Response: Failure, invalid product
+[MAIN] shouldExit flag set - terminating before UI initialization
