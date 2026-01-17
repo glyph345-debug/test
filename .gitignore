@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Test outputs
+.test_results/
+coverage/
+
+# Logs
+test_logs/
+
+# Personal settings
+*.bak
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
